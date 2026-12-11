@@ -113,6 +113,9 @@ def rate_ok(ip):
 
 AR_ERRORS = [
     (r"sign in to confirm|not a bot|bot", "الموقع رافض التحميل من سيرفر الاستضافة (بيطلب تسجيل دخول/كابتشا). ده مش عيب في اللينك."),
+    (r"failed to extract any player response|unable to extract yt initial|player response",
+     "يوتيوب بيمنع التحميل من سيرفرات الاستضافة (بيدوّر على تسجيل دخول حقيقي). اللينك سليم، بس السيرفر محجوب."),
+    (r"only works when logged-in|login required to access|logged-in", "الموقع ده بيطلب تسجيل دخول عشان ينزّل الفيديو."),
     (r"login required|requires authentication|private video|not available in your country|members-only",
      "الفيديو محتاج تسجيل دخول أو مش متاح للعامة."),
     (r"unsupported url|no suitable info extractor", "الموقع ده مش مدعوم أو اللينك مش لينك فيديو."),
